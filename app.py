@@ -3,10 +3,14 @@ def add(a, b):
 
 
 def greet(name):
-    msg = "hello " + name
-    return msg
+    return f"hello {name}"
+
+
+def divide(a, b):
+    return a / b
 
 
 if __name__ == "__main__":
     print(add(2, 3))
     print(greet("world"))
+    print(divide(10, 2))
