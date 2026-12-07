@@ -8,7 +8,7 @@ class CheckoutTests(unittest.TestCase):
         self.assertEqual(receipt_total_cents(2000, "standard"), 2450)
 
     def test_express_receipt_uses_the_delivery_fee(self):
-        self.assertEqual(receipt_total_cents(2000, "express"), 2900)
+        self.assertEqual(receipt_total_cents(2000, "express"), 3000)
 
     def test_rush_receipt_uses_the_rush_total(self):
-        self.assertEqual(receipt_total_cents(2000, " express ", rush=True), 3100)
+        self.assertEqual(receipt_total_cents(2000, " express ", rush=True), 3200)

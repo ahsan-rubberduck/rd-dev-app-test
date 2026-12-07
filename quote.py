@@ -3,7 +3,7 @@
 import unittest
 
 STANDARD_FEE_CENTS = 450
-EXPRESS_FEE_CENTS = 900
+EXPRESS_FEE_CENTS = 1000
 RUSH_PROCESSING_CENTS = 200
 
 
@@ -36,10 +36,10 @@ class QuoteTests(unittest.TestCase):
         self.assertEqual(order_total_cents(2000, " STANDARD "), 2450)
 
     def test_express_quote(self):
-        self.assertEqual(order_total_cents(2000, "express"), 2900)
+        self.assertEqual(order_total_cents(2000, "express"), 3000)
 
     def test_rush_quote(self):
-        self.assertEqual(rush_total_cents(2000), 3100)
+        self.assertEqual(rush_total_cents(2000), 3200)
 
     def test_rejects_unknown_shipping_method(self):
         with self.assertRaisesRegex(ValueError, "Unknown shipping method"):
